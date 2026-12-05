@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060b20">
+  <meta name="description" content="Neon Drift, a neon vector asteroids arcade game.">
+  <title>Neon Drift // Asteroid Command</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell">
+    <div class="brand-strip" aria-hidden="true">
+      <span class="brand-mark">✦</span>
+      <span>NEON DRIFT</span>
+      <span class="brand-divider">//</span>
+      <span>ASTEROID COMMAND</span>
+    </div>
+    <canvas id="gameCanvas" width="960" height="640" aria-label="Neon Drift arcade game"></canvas>
+    <p class="screen-reader" id="gameHelp">
+      Use Arrow keys or W A S D to fly, Space to fire, P to pause, M to mute, and H to view high scores.
+    </p>
+    <div class="footer-strip" aria-hidden="true">
+      <span>OFFLINE ARCADE BUILD</span>
+      <span>•</span>
+      <span>WASD / ARROWS + SPACE</span>
+      <span>•</span>
+      <span>PRESS H FOR SCORES</span>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

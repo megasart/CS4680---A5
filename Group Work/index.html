@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Asteroids: Neon Frontier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="cabinet">
+    <header><div><p class="eyebrow">DEEP SPACE ARCADE // LOCAL BUILD</p><h1>NEON FRONTIER</h1></div><div class="badge">AST-01</div></header>
+    <section class="screen-wrap"><canvas id="game" width="960" height="600" aria-label="Neon Frontier game"></canvas>
+      <div id="overlay" class="overlay"><h2 id="overlayTitle">NEON FRONTIER</h2><p id="overlayText">Clear three sectors. Keep moving. Own the high score.</p><button id="startBtn">START MISSION</button><p class="controls">Move: <b>WASD</b> / arrows &nbsp; Fire: <b>SPACE</b> &nbsp; Pause: <b>P / ESC</b> &nbsp; Restart: <b>R</b></p></div>
+    </section>
+    <section class="hud"><span>Score <b id="score">000000</b></span><span>Sector <b id="level">1</b>/3</span><span>Lives <b id="lives">3</b></span><span id="objective">DESTROY ALL HOSTILES</span><span id="streak"></span><span id="status">READY</span></section>
+    <aside><h3>TOP 10 PILOTS</h3><ol id="scores"></ol></aside>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
